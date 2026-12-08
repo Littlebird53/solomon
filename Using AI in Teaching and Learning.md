@@ -209,7 +209,7 @@ To help students use AI in their research effectively and ethically, they will n
 ## AI-Enabled Assignments
 - [[AI Didn’t Destroy Critical Thinking. We Did. - Dan Sarofian-Butin, Education Next.pdf]]
 - Dan Sarofian-Butin, "[A.I. is a Copernican Revolution in Education.](https://www.realcleareducation.com/articles/2025/12/03/ai_is_a_copernican_revolution_in_education_1151009.html)" RealClearEducation, Dec. 3, 2025.
-- Dan Sarofian-Butin, "At the Crossroads of Innovation: Embracing AI to Foster Deep Learning in the College Classroom." EDUCAUSE Review, 
+- Dan Sarofian-Butin, "[At the Crossroads of Innovation: Embracing AI to Foster Deep Learning in the College Classroom.](https://er.educause.edu/articles/2024/7/at-the-crossroads-of-innovation-embracing-ai-to-foster-deep-learning-in-the-college-classroom)" EDUCAUSE Review, July 14, 2024.
 - [[I start my lectures by introducing my teaching assistant Gen AI - Dan Sarofian-Butin, Times Higher Ed.pdf]]
 
 [^1]: Ofgang, “6 ways teachers can tell if students are using AI.” https://www.techlearning.com/how-to/6-ways-teachers-can-tell-students-are-using-ai
