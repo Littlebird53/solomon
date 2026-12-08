@@ -4,31 +4,15 @@ type:
 open: true
 publish: "true"
 ---
-Howdy ADVANCE Team,
-
-Today I attempt the impossible: presenting a balanced view of using Artificial Intelligence in an educational context. I think there are ways that AI can add value to education, and also ways that it can utterly destroy it. For certain tasks, AI is a total game-changer. For others, it’s pretty nearly worthless. 
-
-I also understand that “AI” has come to mean “technology I don’t understand” in some circles, so I want to clarify that I am just writing about using chat-bot style generative Large Language Models (LLM) and not about the broader ways we can judiciously use technology in education. 
-
-The guide, titled “Cultivating Non-Artificial Intelligence in Your Teaching”, has 4 parts:
-1. Thinking through AI and the purpose of Education
-2. AI-enabled Assignment Ideas
-3. Preventing AI Use
-4. Detecting AI Use
-
-In () pages I try to give real answers about some major questions, while pointing you to additional resources if you want to go further. For better or worse, I promise everything you read is written by me.
-
-NOTE: I do not discuss the theology of AI in education, or using AI for research or other topics not primarily oriented towards student learning. If you are interested in the former, check our Dr. Kristen Ferguson’s 2024 Academic Convocation paper, “Educating Humans in the Age of AI: A Christian Perspective” (https://www.youtube.com/watch?v=QL8u0vWI8XM).
-
-Bryce
-
----
 # 3 principles about technology & education
 Before diving into whether you should empower AI in your classroom or ban it entirely, we need to consider a few bigger picture ideas about what AI does and doesn’t mean for education. Allow me to make a few claims that I think will serve you well:
 ## 1. No technology fundamentally changes the goal of education.
 Whether you think education is primarily designed to shape moral people, train critical thinking, transfer information, or prepare for a job, all of these things still require educating human minds using introducing new information, asking students to perform something too difficult for them, and providing feedback to help them get there. This was true before AI, the internet, TV, radio, books, and even written language itself.
 ## 2. Technology makes the raw materials of thinking, not thinking itself, more plentiful.
 Education is one of the most expensive human behaviors of all time. It requires tremendous time, effort, and access to information and expertise that are painfully difficult and expensive to acquire. And, relative to other processes in ordinary life, education is remarkably resistant to technological improvement. For comparison, since 1800 U.S. agricultural productivity has increased 34x, information access by an unimaginable number, and yet, if college entrance exams are any evidence, our thinking may not have improved at all. This is because while technology can alleviate many of the prohibitive costs of education in finances or physical access, the largest barrier to education has always been the effort required to think deeply. Having a surplus of the raw materials for thinking is tremendously helpful, but does not substitute having to do the hard work of thinking for yourself.
+
+> [!NOTE] Perspective Shift
+> Technology is a like a lever for the mind. It magnifies what the mind is able to do, without increasing its strength. Learning, like lifting weights, increases the strength of the mind itself. This is why John Dyer says AI accelerates research but not learning.[^5]
 ## 3. Technology eliminates the human need for certain kinds of knowledge.
 Case in point: I do not know how to use the library card catalog system that my parents, and some of you, used in school, yet no one decries the loss of card catalog systems in higher education. Similarly, I can drive a manual transmission and on Los Angeles freeways, but not ride a horse to class or between parishes on my preaching circuit. The widespread loss of these kinds of knowledge is not a major issue because the learning they eliminated was peripheral to the true motivating purpose.
 While new technology also requires learning a new kind of knowledge (e.g. using a computer), the trend is always towards less work (and learning is a lot of work).
@@ -221,3 +205,5 @@ To help students use AI in their research effectively and ethically, they will n
 [^3]: Bradley Emi, “Comprehensive guide to spotting AI writing patterns.”
 
 [^4]: Joe Stech, “The information theory behind why AI writing sucks.” *Pangram.* 19 May 2026. https://www.pangram.com/blog/joe-stech-information-theory-why-ai-writing-sucks
+
+[^5]: Trish Shea, “[Rethinking the seminary library in the new era of A.I.](https://www.intrust.org/in-trust-magazine/autumn-2026/rethinking-the-seminary-library-in-the-new-ear-of-a-i)” *In Trust*, Autumn 2026. 
