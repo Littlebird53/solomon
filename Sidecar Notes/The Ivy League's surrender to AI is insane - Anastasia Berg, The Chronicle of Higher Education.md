@@ -1,3 +1,12 @@
+---
+type:
+  - source
+subtype:
+  - "[[paper]]"
+topic:
+  - "[[Artificial Intelligence]]"
+publish: "true"
+---
 ### Citation
  Anastasia Berg, “The Ivy League's surrender to AI is insane.” *The Chronicle of Higher Education*. Sept. 10, 2026. https://www.chronicle.com/article/harvards-and-dartmouths-ai-embrace-is-insane
 # Summary
