@@ -193,7 +193,7 @@ To help students use AI in their research effectively and ethically, they will n
 - [[Reclaiming phronesis in the age of artificial intelligence - Daniel Anderson, Elon 2026.pdf]]
 - Thibault Spirlet, “[A history professor says AI didn’t break college — it exposed how broken it already was.](https://www.businessinsider.com/ai-didnt-break-college-it-exposed-broken-system-professor-2025-11)” *Business Insider,* Nov. 30, 2025.
 - [[AI Can Improve Scholarly Writing — If We Use It Right - Brayden King, The Chronicle of Higher Education.pdf]]
-- [[Your Pre-AI Ph.D. Is a Precious Commodity - Evan Sandsmark, The Chronicle of Higher Education.pdf]]
+- [[Your pre-AI Ph.D. is a precious commodity - Evan Sandsmark, The Chronicle of Higher Education]]
 - Daniel Standford, "[The best AI syllabus policies I've seen so far.](https://danielstanford.substack.com/p/the-best-ai-syllabus-policies-ive)" *Daniel Standford's Substack,* Jan. 16, 2024.
 ## Identifying AI Use
 - Thomas Cox, “[How to tell if writing is AI: The 6 elements of robot style.](https://huntingthemuse.net/library/how-to-tell-if-writing-is-ai)” *Hunting the Muse.net*. 20 Sept. 2025.
