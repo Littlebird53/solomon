@@ -7,6 +7,8 @@ type:
 subtype:
   - "[[paper]]"
 ---
+### Citation
+Beth McMurtie, “The new nanny state.” *The Chronicle of Higher Education.* Oct 12, 2026. https://www.chronicle.com/article/the-new-nanny-state
 # Summary
 [[Artificial Intelligence]] [[cheating]] has created an “arms race” and cat and mouse game between cheating and detection software which has reached extreme lengths, with some professors requiring Google Docs outlining in separate locked documents with version history and manual writing time logs. Use is hugely prevalent and increasing rapidly, but increasing surveillance is against the core values of my instructors.
 My statements:
