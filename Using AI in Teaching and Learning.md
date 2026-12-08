@@ -181,7 +181,14 @@ To help students use AI in their research effectively and ethically, they will n
 > 8. **Engaging a Counter Argument:** “Provide a strong counterargument to the thesis and supporting evidence provided by my paper. Identify any logical fallacies, misrepresentations of the evidence, or important factors that I have overlooked.”
 > 9. **Identify Future Steps:** “I have finished a research project for my course but am still interested in this topic and want to dive further into it. Given the work I have already done, suggest the next best sources I should read in order to advance my understanding of this topic.”
 
-# Bibliography
+# Additional Reading
+## AI and Educational Theory
+- The Lossless Group, “[A theory of lossless innovation.](https://www.lossless.group/read/through)”
+- [[Variables associated with high achievement in higher education - Schnieder, Preckel,]]
+- [[Your pre-AI PhD is a precious commodity - Evan Sandsmark]]
+- [[📰 AI can improve scholarly writing, if we use it right - Brayden King]]
+- [[Reclaiming phronesis in the age of artificial intelligence - Daniel J. Anderson]]
+- Thibault Spirlet, “[A history professor says AI didn’t break college — it exposed how broken it already was.](https://www.businessinsider.com/ai-didnt-break-college-it-exposed-broken-system-professor-2025-11)” *Business Insider,* Nov. 30, 2025.
 ## Identifying AI Use
 - Thomas Cox, “[How to tell if writing is AI: The 6 elements of robot style.](https://huntingthemuse.net/library/how-to-tell-if-writing-is-ai)” *Hunting the Muse.net*. 20 Sept. 2025.
 - “[Faculty Guide to Generative AI: Detecting AI](https://libguides.pace.edu/c.php?g=1292205&p=9488470)” *Pace University*.
@@ -199,7 +206,10 @@ To help students use AI in their research effectively and ethically, they will n
 - [[A.I. is a Copernican revolution in education - Dan Sarofian-Butin]]
 - [[At the crossroads of innovation; Embracing AI to foster deep learning in the college classroom - Dan Sarofian-Butin]]
 - [[I start my lectures by introducing my teaching assistant; GenAI - Dan Sarofian-Butin]]
-
+- [[AI Didn’t Destroy Critical Thinking. We Did. - Education Next.pdf]]
+- [[A.I. is a Copernican Revolution in Education _ RealClearEducation.pdf]]
+- [[At the Crossroads of Innovation_ Embracing AI to Foster Deep Learning in the College Classroom _ EDUCAUSE Review.pdf]]
+- 
 
 - [[📰 A Theory of Lossless Innovation - Lossless]]
 - [[📰 AI can improve scholarly writing, if we use it right - Brayden King]]
