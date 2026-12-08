@@ -206,10 +206,10 @@ To help students use AI in their research effectively and ethically, they will n
 - [[A.I. is a Copernican revolution in education - Dan Sarofian-Butin]]
 - [[At the crossroads of innovation; Embracing AI to foster deep learning in the college classroom - Dan Sarofian-Butin]]
 - [[I start my lectures by introducing my teaching assistant; GenAI - Dan Sarofian-Butin]]
-- [[AI Didn’t Destroy Critical Thinking. We Did. - Education Next.pdf]]
-- [[A.I. is a Copernican Revolution in Education _ RealClearEducation.pdf]]
-- [[At the Crossroads of Innovation_ Embracing AI to Foster Deep Learning in the College Classroom _ EDUCAUSE Review.pdf]]
-- 
+- [[AI Didn’t Destroy Critical Thinking. We Did. - Dan Sarofian-Butin, Education Next.pdf]]
+- [[A.I. is a Copernican Revolution in Education - Dan Sarofian-Butin, RealClearEducation.pdf]]
+- [[At the Crossroads of Innovation_ Embracing AI to Foster Deep Learning in the College Classroom - Dan Sarofian-Butin, EDUCAUSE Review.pdf]]
+- [[I start my lectures by introducing my teaching assistant_ GenAI _ THE Campus Learn, Share, Connect.pdf]]
 
 - [[📰 A Theory of Lossless Innovation - Lossless]]
 - [[📰 AI can improve scholarly writing, if we use it right - Brayden King]]
