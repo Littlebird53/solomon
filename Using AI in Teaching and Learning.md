@@ -185,7 +185,7 @@ To help students use AI in their research effectively and ethically, they will n
 ## AI and Educational Theory
 - The Lossless Group, “[A theory of lossless innovation.](https://www.lossless.group/read/through)”
 - [[Variables associated with high achievement in higher education - Schnieder, Preckel,]]
-- [[Reclaiming phronesis in the age of artificial intelligence - Daniel J. Anderson]]
+- [[Reclaiming phronesis in the age of artificial intelligence - Daniel Anderson, Elon 2026.pdf]]
 - Thibault Spirlet, “[A history professor says AI didn’t break college — it exposed how broken it already was.](https://www.businessinsider.com/ai-didnt-break-college-it-exposed-broken-system-professor-2025-11)” *Business Insider,* Nov. 30, 2025.
 - [[AI Can Improve Scholarly Writing — If We Use It Right - Brayden King, The Chronicle of Higher Education.pdf]]
 - [[Your Pre-AI Ph.D. Is a Precious Commodity - Evan Sandsmark, The Chronicle of Higher Education.pdf]]
@@ -205,20 +205,6 @@ To help students use AI in their research effectively and ethically, they will n
 - [[A.I. is a Copernican Revolution in Education - Dan Sarofian-Butin, RealClearEducation.pdf]]
 - [[At the Crossroads of Innovation_ Embracing AI to Foster Deep Learning in the College Classroom - Dan Sarofian-Butin, EDUCAUSE Review.pdf]]
 - [[I start my lectures by introducing my teaching assistant Gen AI - Dan Sarofian-Butin, Times Higher Ed.pdf]]
-
-- [[📰 A Theory of Lossless Innovation - Lossless]]
-- [[📰 AI can improve scholarly writing, if we use it right - Brayden King]]
-- [[📰 A history professor says AI didn't break college - it exposed how broken it's already was - Thibault Spirlet]]
-- [[📰 The Ivy League cheating scandal no one wants to talk about - Evan Goldstein]]
-- [[🗞️ In Trust Magazine#Autumn 2026, vol.]], John Dyer quote about AI accelerating research, not learning.
-- [[Variables associated with high achievement in higher education - Schnieder, Preckel,]]
-- [[Your pre-AI PhD is a precious commodity - Evan Sandsmark]]
-
-[[Has AI destroyed the doctoral dissertation - Dan Sarofian-Butin]]
-[[AI, cheating, and the illusion of learning - Dan Sarofian-Butin]]
-[[In the age of AI, is education just an illusion - Dan Sarofian-Butin]]
-[[I'm a professor. I no longer know what my job is - Dan Sarofian-Butin]]
-[[I thought I could harness AI for the good, but I was wrong. Now what - Dan Sarofian-Butin]]
 
 [^1]: Ofgang, “6 ways teachers can tell if students are using AI.” https://www.techlearning.com/how-to/6-ways-teachers-can-tell-students-are-using-ai
 
