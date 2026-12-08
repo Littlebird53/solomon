@@ -185,16 +185,15 @@ To help students use AI in their research effectively and ethically, they will n
 ## AI and Educational Theory
 - The Lossless Group, “[A theory of lossless innovation.](https://www.lossless.group/read/through)”
 - [[Variables associated with high achievement in higher education - Schnieder, Preckel,]]
-- [[Your pre-AI PhD is a precious commodity - Evan Sandsmark]]
-- [[📰 AI can improve scholarly writing, if we use it right - Brayden King]]
 - [[Reclaiming phronesis in the age of artificial intelligence - Daniel J. Anderson]]
 - Thibault Spirlet, “[A history professor says AI didn’t break college — it exposed how broken it already was.](https://www.businessinsider.com/ai-didnt-break-college-it-exposed-broken-system-professor-2025-11)” *Business Insider,* Nov. 30, 2025.
+- [[AI Can Improve Scholarly Writing — If We Use It Right - Brayden King, The Chronicle of Higher Education.pdf]]
+- [[Your Pre-AI Ph.D. Is a Precious Commodity - Evan Sandsmark, The Chronicle of Higher Education.pdf]]
 ## Identifying AI Use
 - Thomas Cox, “[How to tell if writing is AI: The 6 elements of robot style.](https://huntingthemuse.net/library/how-to-tell-if-writing-is-ai)” *Hunting the Muse.net*. 20 Sept. 2025.
 - “[Faculty Guide to Generative AI: Detecting AI](https://libguides.pace.edu/c.php?g=1292205&p=9488470)” *Pace University*.
 - Erik Ofgang, “[6 ways teachers can tell if students are using AI.](https://www.techlearning.com/how-to/6-ways-teachers-can-tell-students-are-using-ai)” *Tech Learning.* 7 Aug. 2024.
 - Edwin Thomas, “[10 AI Patterns, and A New Way to Understand AI-Like Writing](https://gptzero.me/news/ai-patterns?utm_term=&utm_campaign=[NB]%20[Search]%20Grammar%20&%20Writing%20Improvement&utm_source=google_paid&utm_medium=paid&hsa_acc=6910501644&hsa_cam=24187444312&hsa_grp=201240081084&hsa_ad=822285995418&hsa_src=g&hsa_tgt=kwl-3500001&hsa_kw=&hsa_mt=a&hsa_net=adwords&hsa_ver=3&gcid=CjwKCAiAhqHXBhAXEiwATbksU0e-xIB2LKR8RyaXD0YVmaxN2M4WYKz_2J-lx6ChOf1hm6CAXMClihoC3f8QAvD_BwE&utm_content=822285995418&cc_platform=google&cc_campaignid=24187444312&cc_adgroupid=201240081084&cc_adid=822285995418&cc_keyword=&cc_matchtype=a&cc_device=c&cc_network=g&cc_placement=&cc_location=9031235&cc_adposition=&cc_gclid=CjwKCAiAhqHXBhAXEiwATbksU0e-xIB2LKR8RyaXD0YVmaxN2M4WYKz_2J-lx6ChOf1hm6CAXMClihoC3f8QAvD_BwE&gad_source=1&gad_campaignid=24187444312&gbraid=0AAAABElBVVDBPsr1jWvCosEo0XtdX-B80&gclid=CjwKCAiAhqHXBhAXEiwATbksU0e-xIB2LKR8RyaXD0YVmaxN2M4WYKz_2J-lx6ChOf1hm6CAXMClihoC3f8QAvD_BwE)” *GPTZero.* 19 Aug. 2026.
-
 ## Preventing AI Use
 - [[The Next Wave of AI-Cheating Technology - , The Chronicle of Higher Education.pdf]]
 - [[Blue Books Are Back. Is That a Good Thing - Haley Zimmerman.pdf]]
@@ -202,10 +201,6 @@ To help students use AI in their research effectively and ethically, they will n
 - [[How to Assign Research Papers Again - Brendan Nyhan & Jeffrey Friedman.pdf]]
 - [[The New Nanny State - Beth McMurtie, The Chronicle of Higher Education.pdf]]
 ## AI-Enabled Assignments
-- [[AI didn't destroy critical thinking. We did - Dan Sarofian-Butin]]
-- [[A.I. is a Copernican revolution in education - Dan Sarofian-Butin]]
-- [[At the crossroads of innovation; Embracing AI to foster deep learning in the college classroom - Dan Sarofian-Butin]]
-- [[I start my lectures by introducing my teaching assistant; GenAI - Dan Sarofian-Butin]]
 - [[AI Didn’t Destroy Critical Thinking. We Did. - Dan Sarofian-Butin, Education Next.pdf]]
 - [[A.I. is a Copernican Revolution in Education - Dan Sarofian-Butin, RealClearEducation.pdf]]
 - [[At the Crossroads of Innovation_ Embracing AI to Foster Deep Learning in the College Classroom - Dan Sarofian-Butin, EDUCAUSE Review.pdf]]
