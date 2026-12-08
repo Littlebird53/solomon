@@ -4,6 +4,8 @@ type:
 topic:
   - "[[Artificial Intelligence]]"
 publish: "true"
+subtype:
+  - "[[paper]]"
 ---
 ### Citation
 Daniel J. Anderson, “Reclaiming phronesis in the age of artificial intelligence: A pedagogical framework for human-centric AI education.” *Student Guide to Artificial Intelligence,* Elon University. 2026.
