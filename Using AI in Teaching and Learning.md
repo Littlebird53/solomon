@@ -200,7 +200,7 @@ To help students use AI in their research effectively and ethically, they will n
 - [[Blue Books Are Back. Is That a Good Thing - Haley Zimmerman.pdf]]
 - [[The Return of the Oral Exam - Beth McMurtie.pdf]]
 - [[How to Assign Research Papers Again - Brendan Nyhan & Jeffrey Friedman.pdf]]
-- [[The New Nanny State - Beth McMurtie.pdf]]
+- [[The New Nanny State - Beth McMurtie, The Chronicle of Higher Education.pdf]]
 ## AI-Enabled Assignments
 - [[AI didn't destroy critical thinking. We did - Dan Sarofian-Butin]]
 - [[A.I. is a Copernican revolution in education - Dan Sarofian-Butin]]
