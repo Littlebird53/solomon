@@ -1,3 +1,9 @@
+---
+type:
+  - guide
+open: true
+publish: "true"
+---
 Howdy ADVANCE Team,
 
 Today I attempt the impossible: presenting a balanced view of using Artificial Intelligence in an educational context. I think there are ways that AI can add value to education, and also ways that it can utterly destroy it. For certain tasks, AI is a total game-changer. For others, it’s pretty nearly worthless. 
@@ -189,7 +195,7 @@ To help students use AI in their research effectively and ethically, they will n
 - Thibault Spirlet, “[A history professor says AI didn’t break college — it exposed how broken it already was.](https://www.businessinsider.com/ai-didnt-break-college-it-exposed-broken-system-professor-2025-11)” *Business Insider,* Nov. 30, 2025.
 - [[AI Can Improve Scholarly Writing — If We Use It Right - Brayden King, The Chronicle of Higher Education.pdf]]
 - [[Your Pre-AI Ph.D. Is a Precious Commodity - Evan Sandsmark, The Chronicle of Higher Education.pdf]]
-- Daniel Standford, "[The best AI syllabus policies I've seen so far.](https://danielstanford.substack.com/p/the-best-ai-syllabus-policies-ive)" ** Jan. 2024.
+- Daniel Standford, "[The best AI syllabus policies I've seen so far.](https://danielstanford.substack.com/p/the-best-ai-syllabus-policies-ive)" *Daniel Standford's Substack,* Jan. 16, 2024.
 ## Identifying AI Use
 - Thomas Cox, “[How to tell if writing is AI: The 6 elements of robot style.](https://huntingthemuse.net/library/how-to-tell-if-writing-is-ai)” *Hunting the Muse.net*. 20 Sept. 2025.
 - “[Faculty Guide to Generative AI: Detecting AI](https://libguides.pace.edu/c.php?g=1292205&p=9488470)” *Pace University*.
