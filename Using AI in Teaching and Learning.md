@@ -196,7 +196,7 @@ To help students use AI in their research effectively and ethically, they will n
 - [[Your pre-AI Ph.D. is a precious commodity - Evan Sandsmark, The Chronicle of Higher Education]]
 - Daniel Standford, "[The best AI syllabus policies I've seen so far.](https://danielstanford.substack.com/p/the-best-ai-syllabus-policies-ive)" *Daniel Standford's Substack,* Jan. 16, 2024.
 - Eric Hogue, “[Christian higher education should lead AI integration](https://www.christianpost.com/voices/christian-higher-education-should-lead-ai-integration.html),” *The Christian Post, Voices,* Oct. 21, 2025. 
-- 
+- [[The Ivy League's surrender to AI is insane - Anastasia Berg, The Chronicle of Higher Education]]
 ## Identifying AI Use
 - Thomas Cox, “[How to tell if writing is AI: The 6 elements of robot style.](https://huntingthemuse.net/library/how-to-tell-if-writing-is-ai)” *Hunting the Muse.net*. 20 Sept. 2025.
 - “[Faculty Guide to Generative AI: Detecting AI](https://libguides.pace.edu/c.php?g=1292205&p=9488470)” *Pace University*.
