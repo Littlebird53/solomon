@@ -202,9 +202,9 @@ To help students use AI in their research effectively and ethically, they will n
 - Edwin Thomas, “[10 AI Patterns, and A New Way to Understand AI-Like Writing](https://gptzero.me/news/ai-patterns?utm_term=&utm_campaign=[NB]%20[Search]%20Grammar%20&%20Writing%20Improvement&utm_source=google_paid&utm_medium=paid&hsa_acc=6910501644&hsa_cam=24187444312&hsa_grp=201240081084&hsa_ad=822285995418&hsa_src=g&hsa_tgt=kwl-3500001&hsa_kw=&hsa_mt=a&hsa_net=adwords&hsa_ver=3&gcid=CjwKCAiAhqHXBhAXEiwATbksU0e-xIB2LKR8RyaXD0YVmaxN2M4WYKz_2J-lx6ChOf1hm6CAXMClihoC3f8QAvD_BwE&utm_content=822285995418&cc_platform=google&cc_campaignid=24187444312&cc_adgroupid=201240081084&cc_adid=822285995418&cc_keyword=&cc_matchtype=a&cc_device=c&cc_network=g&cc_placement=&cc_location=9031235&cc_adposition=&cc_gclid=CjwKCAiAhqHXBhAXEiwATbksU0e-xIB2LKR8RyaXD0YVmaxN2M4WYKz_2J-lx6ChOf1hm6CAXMClihoC3f8QAvD_BwE&gad_source=1&gad_campaignid=24187444312&gbraid=0AAAABElBVVDBPsr1jWvCosEo0XtdX-B80&gclid=CjwKCAiAhqHXBhAXEiwATbksU0e-xIB2LKR8RyaXD0YVmaxN2M4WYKz_2J-lx6ChOf1hm6CAXMClihoC3f8QAvD_BwE)” *GPTZero.* 19 Aug. 2026.
 ## Preventing AI Use
 - [[The next wave of AI-cheating technology - Susan E. Ray, The Chronicle of Higher Education]]
-- [[Blue Books Are Back. Is That a Good Thing - Haley Zimmerman.pdf]]
+- [[Blue books are back. Is that a good thing - Haley Zimmerman, The Chronicle of Higher Education]]
 - [[The return of the oral exam - Beth McMurtie, The Chronicle of Higher Education]]
-- [[How to Assign Research Papers Again - Brendan Nyhan & Jeffrey Friedman.pdf]]
+- [[How to assign research papers again - Brendan Nyhan, Jeffrey A. Friedman, The Chronicle of Higher Education]]
 - [[The new nanny state - Beth McMurtie, The Chronicle of Higher Education]]
 ## AI-Enabled Assignments
 - [[AI Didn’t Destroy Critical Thinking. We Did. - Dan Sarofian-Butin, Education Next.pdf]]
