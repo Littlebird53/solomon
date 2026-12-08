@@ -1,6 +1,11 @@
 ---
 type:
   - source
+subtype:
+  - "[[paper]]"
+topic:
+  - "[[Artificial Intelligence]]"
+publish: "true"
 ---
 ### Citation
 Dan Sarofian-Butin, “A.I. is a Copernican revolution in education.” *RealClear Education.* Dec. 3, 2025. https://www.realcleareducation.com/articles/2025/12/03/ai_is_a_copernican_revolution_in_education_1151009.html
