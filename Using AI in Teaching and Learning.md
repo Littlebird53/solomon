@@ -190,7 +190,6 @@ To help students use AI in their research effectively and ethically, they will n
 # Additional Reading
 ## AI and Educational Theory
 - The Lossless Group, “[A theory of lossless innovation.](https://www.lossless.group/read/through)”
-- [[Variables associated with high achievement in higher education - Schnieder, Preckel,]]
 - [[Reclaiming phronesis in the age of artificial intelligence - Daniel Anderson, Elon 2026.pdf]]
 - Thibault Spirlet, “[A history professor says AI didn’t break college — it exposed how broken it already was.](https://www.businessinsider.com/ai-didnt-break-college-it-exposed-broken-system-professor-2025-11)” *Business Insider,* Nov. 30, 2025.
 - [[AI Can Improve Scholarly Writing — If We Use It Right - Brayden King, The Chronicle of Higher Education.pdf]]
