@@ -74,7 +74,7 @@ Common features of AI written text include:
 
 AI writing style is pretty bland (“if elevator music wrote an essay”[^1], or “the conversational equivalent of hotel lobby decor”[^4]), but more importantly, is generic, whereas each student has a unique, even if undeveloped, writing style. This is because “AI aggregates so many sources of text and information that it has no clear perspective or point of view: it aggregates so many perspectives that it has none itself.”[^3]
 ## Creating Consistent AI Disclosures
-Perhaps the easiest way to identify AI use is to ask students to describe how they did or did not use it, but even if your students are perfectly honest, this method is not without its flaws. Asking your students whether they did or did not use AI is not helpful because it leads to inconsistent and incomplete responses from students that do not provide enough information for you to respond appropriately. 
+Perhaps the easiest way to identify AI use is to ask students to describe how they did or did not use it, but even if your students are perfectly honest, this method is not without its flaws. No matter your AI policy, asking your students whether they did or did not use AI is not helpful, because it provides inconsistent responses without enough information for you to respond appropriately. 
 
 > [!QUESTION] Which of the following prompts are acceptable in your course?
 > - Using an AI-enabled search engine to find relevant sources for a research project
@@ -85,7 +85,7 @@ Perhaps the easiest way to identify AI use is to ask students to describe how th
 > - Having AI turn the student’s outline into a full-written paper
 > - Allowing AI to rewrite a paragraph of a student-written paper
 > - Using an AI citation generator to produce Turabian footnotes and bibliography entries
-> - Asking AI to pre-grade a student-written paper using the provided assignment instructions and rubric
+> - Asking AI to evaluate a student-written paper using the provided assignment instructions and rubric
 
 Some of the above uses are harmless and nearly unavoidable, while others are clearly inappropriate, but without clear instructions a student will not know which ones they are allowed to use, and which, or how, they should disclose AI assistance. To help your students provide informed AI-use disclosures I suggest the following steps:
 1. Using specific use cases like those provided above, reach a detailed understanding of what kinds of AI use are acceptable and which are prohibited in your class.
