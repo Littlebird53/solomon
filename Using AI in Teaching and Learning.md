@@ -4,6 +4,7 @@ type:
 open: true
 publish: "true"
 ---
+Thinking about Artificial Intelligence and education can be overwhelming for anyone. A lot o
 # 3 principles about technology & education
 Before diving into whether you should empower AI in your classroom or ban it entirely, we need to consider a few bigger picture ideas about what AI does and doesn’t mean for education. Allow me to make a few claims that I think will serve you well:
 ## 1. No technology fundamentally changes the goal of education.
