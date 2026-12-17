@@ -182,7 +182,7 @@ To help students use AI in their research effectively and ethically, they will n
 
 # Additional Reading
 ## AI and Educational Theory
-- Kristen Ferguson, "Education Christians in the Age of AI: A Christian perspective." Academic Convocation paper given at Gateway Seminary, 
+- Kristen Ferguson, "[Education Christians in the Age of AI: A Christian perspective.](https://www.youtube.com/watch?v=QL8u0vWI8XM)" Academic Convocation paper given at Gateway Seminary, Oct. 11, 2024.
 - The Lossless Group, “[A theory of lossless innovation.](https://www.lossless.group/read/through)”
 - [[Reclaiming phronesis in the age of artificial intelligence - Daniel Anderson, Elon]]
 - Thibault Spirlet, “[A history professor says AI didn’t break college — it exposed how broken it already was.](https://www.businessinsider.com/ai-didnt-break-college-it-exposed-broken-system-professor-2025-11)” *Business Insider,* Nov. 30, 2025.
