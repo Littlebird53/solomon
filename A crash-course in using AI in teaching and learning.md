@@ -87,7 +87,7 @@ Perhaps the easiest way to identify AI use is to ask students to describe how th
 > - Using an AI citation generator to produce Turabian footnotes and bibliography entries
 > - Asking AI to identify weaknesses in a paper using the instructor's prompt and rubric 
 
-Some of the above uses are harmless and nearly unavoidable, while others are clearly inappropriate, but without clear instructions a student will not know which ones they are allowed to use, and which, or how, they should disclose. To help your students provide informed AI-use disclosures I suggest the following steps:
+Some of the above uses are harmless and nearly unavoidable, while others are clearly inappropriate, but without clear instructions a student will not know which ones they are allowed to use, and which, or how, they should disclose. Regardless of what you want students to disclose, here are 4 tips that will help you communicate your expectations to students:
 1. Using specific use cases like those provided above, reach a detailed understanding of what kinds of AI use are acceptable and which are prohibited in your class.
 2. Describe the rationale for which uses you allow and which you prohibit so students can apply your principles to the tools and workflows they are familiar with.
 3. Provide analogies to familiar study/research methods for each AI use allowed or prohibited. (E.g. “You can brainstorm your assignment with AI as you would meet to discuss with a peer, but do not use any writing that belongs to someone or something else in your submission.”)
