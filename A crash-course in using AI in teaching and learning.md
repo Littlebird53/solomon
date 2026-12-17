@@ -44,7 +44,7 @@ Whether you want students to use AI in your course or have banned it entirely, y
 - Creating Consistent AI Disclosures
 - Tools & Strategies for AI Detection
 ## Characteristics of AI writing
-One way to identify AI writing is by finding common patterns within the resulting text that are far more commonly produced by AI writing tools than by human authors. While some are more obvious than others, the frequency that these patterns can indicate AI authorship. A student might use a cliche phrase or stock structure once or twice, but 3+ times is unlikely.
+AI uses certain patterns far more frequently than ordinary humans do. To help you identify these patterns, a list of the most common AI patterns One way to identify AI writing is by finding patterns that are far more commonly produced by AI writing tools than by human authors. While some are more obvious than others, the frequency that these patterns can indicate AI authorship. A student might use a cliche phrase or stock structure once or twice, but 3+ times is unlikely.
 
 Because AI technology changes quickly and reducing the distinctiveness of AI-generated text is a high priority for many LLM’s, as models improve, the extent to which they exhibit the following traits will change, and new patterns will emerge.
 
