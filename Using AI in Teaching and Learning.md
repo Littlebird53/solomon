@@ -208,4 +208,4 @@ To help students use AI in their research effectively and ethically, they will n
 
 [^5]: Trish Shea, “[Rethinking the seminary library in the new era of A.I.](https://www.intrust.org/in-trust-magazine/autumn-2026/rethinking-the-seminary-library-in-the-new-ear-of-a-i)” *In Trust*, Autumn 2026. 
 
-[^6]: 
+[^6]: [[Should academics trust Pangram - Jeffrey Young, the Chronicle of Higher Education]]
