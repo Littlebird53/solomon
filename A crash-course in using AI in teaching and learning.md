@@ -87,14 +87,14 @@ Perhaps the easiest way to identify AI use is to ask students to describe how th
 > - Using an AI citation generator to produce Turabian footnotes and bibliography entries
 > - Asking AI to identify weaknesses in a paper using the instructor's prompt and rubric 
 
-Some of the above uses are harmless and nearly unavoidable, while others are clearly inappropriate, but without clear instructions a student will not know which ones they are allowed to use, and which, or how, they should disclose. Regardless of what you want students to disclose, here are 4 tips that will help you communicate your expectations to students:
+Some of the above uses are harmless and nearly unavoidable, while others are clearly inappropriate, but without clear instructions a student will not know which ones they are allowed to use, and which, or how, they should disclose. Think through your disclosure expectations using the following 4 steps:
 1. Using specific use cases like those provided above, reach a detailed understanding of what kinds of AI use are acceptable and which are prohibited in your class.
 2. Describe the rationale for which uses you allow and which you prohibit so students can apply your principles to the tools and workflows they are familiar with.
 3. Provide analogies to familiar study/research methods for each AI use allowed or prohibited. (E.g. “You can brainstorm your assignment with AI as you would meet to discuss with a peer, but do not use any writing that belongs to someone or something else in your submission.”)
 4. Provide disclosure expectations up-front so students can properly document and share their use of AI with enough description for you to evaluate the student’s true work.
 ## Tools & Strategies for Detecting AI Use
 ### Companion Assignments
-One strategy for detecting AI use is to use companions assignments of a modality that are less susceptible to AI use. You can assign these to everyone as a matter of course or only upon suspicion of improper AI use. See some example strategies below:
+One strategy for detecting AI use is to use companions assignments of a modality that are less susceptible to AI use. You can assign these to everyone as a matter of course or only upon suspicion of improper AI use. Examples include:
 - **Oral Defense / Classroom Presentation:** Ask each student to summarize their written work to the class and answer questions about it. You can prepare questions or have peers read the work ahead of time and prepare questions.
 - **Ad-hoc Interviews:** If you suspect a student of AI use, ask them to speak with you individually and answer some questions in an informal, unprepared context about their work. 
 - **Bibliography Spot-checking:** Select a random source on a student’s bibliography and ask them to describe where they found it, what they read, and how they used it in their paper. Students who used AI to find and integrate sources typically cannot describe the source, nor will they know where the source is cited in their paper.
