@@ -5,8 +5,7 @@ open: true
 publish: "true"
 ---
 There are few things that instructors I speak to feel less equipped to deal with than Artificial Intelligence. Given that most of us much prefer Bible and theology to technology and live already busy lives, the prospect of understanding and keeping up with the rapidly-changing technology can be intimidating. 
-Never fear! 
-This crash-course is designed to put you in the driver seat to make informed decisions about AI use in your classes. In it, I make 3 claims about technology and education, b
+Never fear! This crash-course is designed to put you in the driver seat to make informed decisions about AI use in your classes.
 # 3 principles about technology & education
 Before diving into whether you should empower AI in your classroom or ban it entirely, we need to consider a few bigger picture ideas about what AI does and doesn’t mean for education. Allow me to make a few claims that I think will serve you well:
 ## 1. No technology fundamentally changes the goal of education.
