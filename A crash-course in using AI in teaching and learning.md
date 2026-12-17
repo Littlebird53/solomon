@@ -44,6 +44,7 @@ Whether you want students to use AI in your course or have banned it entirely, y
 - Creating Consistent AI Disclosures
 - Tools & Strategies for AI Detection
 ## Characteristics of AI writing
+AI uses certain patterns far more frequently than ordinary humans do. The following list of common AI patterns can help you identify this, but remember that *frequency* is the key factor. A student might use a cliche phrase or stock structure once or twice, but 3+ times is unlikely.
 
 Because AI technology changes quickly and reducing the distinctiveness of AI-generated text is a high priority for many LLM’s, as models improve, the extent to which they exhibit the following traits will change, and new patterns will emerge.
 
