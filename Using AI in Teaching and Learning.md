@@ -90,7 +90,7 @@ One strategy for detecting AI use is to use companions assignments of a modality
 - **Ad-hoc Interviews:** If you suspect a student of AI use, ask them to speak with you individually and answer some questions in an informal, unprepared context about their work. 
 - **Bibliography Spot-checking:** Select a random source on a student’s bibliography and ask them to describe where they found it, what they read, and how they used it in their paper. Students who used AI to find and integrate sources typically cannot describe the source, nor will they know where the source is cited in their paper.
 ### Detection Software
-AI detection software is notoriously unreliable and so should be used with caution and in conjunction with other methods. The reliability of different detection models varies widely and the on-going arms race between AI models designed to elude detection and detection software powered by the very same AI models means that it is very difficult to recommend any particular software for more than a year. Pangram is among the best recommended software at present and allows limited free use. At this time, ADVANCE does not provide access to AI detection software.
+AI detection software is notoriously unreliable and so should be used with caution and in conjunction with other methods. Detection can fail by (1) failing to identify AI writing and (2) falsely flagging human writing as AI-generated. The reliability of different detection models varies widely and the on-going arms race between AI models designed to elude detection and detection software powered by the very same AI models means that it is very difficult to recommend any particular software for more than a year. Pangram is among the best recommended software at present and allows limited free use.[^6] At this time, ADVANCE does not provide access to AI detection software.
 ### Prompt Traps
 The basic idea here is to give assignment instructions that will cause AI to respond in a uniquely identifiable way. The most common kind is to include an additional prompt element to your written instructions that is hidden (usually by changing the font color to white) to human readers but will be included if the student uses copy/paste or upload to give the assignment to an AI assistant. Other examples include simply giving contradictory assignments instructions either orally in class or via another form of communication like email.
 
@@ -207,3 +207,5 @@ To help students use AI in their research effectively and ethically, they will n
 [^4]: Joe Stech, “The information theory behind why AI writing sucks.” *Pangram.* 19 May 2026. https://www.pangram.com/blog/joe-stech-information-theory-why-ai-writing-sucks
 
 [^5]: Trish Shea, “[Rethinking the seminary library in the new era of A.I.](https://www.intrust.org/in-trust-magazine/autumn-2026/rethinking-the-seminary-library-in-the-new-ear-of-a-i)” *In Trust*, Autumn 2026. 
+
+[^6]: 
