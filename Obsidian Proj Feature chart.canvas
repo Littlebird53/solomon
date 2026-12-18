@@ -23,19 +23,9 @@
 			"height":600
 		},
 		{
-			"id":"b33a56be0b417998",
-			"type":"text",
-			"text":"# Plugins to Revisit\n- ZettelFlow\n- Vault CMS\n- Story Line",
-			"styleAttributes":{},
-			"x":-1420,
-			"y":540,
-			"width":440,
-			"height":320
-		},
-		{
 			"id":"501ce4da5d1126e8",
 			"type":"text",
-			"text":"# UX\n\n## Interface Navigation\n\n\n## Homepage\n- easiest access to active courses\n- access to previous courses\n- direct access to assignments\n- calendar with due dates & class meetings\n\n## Division between notes/sections\n",
+			"text":"# UX\n\n## Interface Navigation\n- display text formatting in links/titles, e.g. italics, :, ?, etc.\n- \n\n## Homepage\n- easiest access to active courses\n- access to previous courses\n- direct access to assignments\n- calendar with due dates & class meetings\n\n## Division between notes/sections\n",
 			"styleAttributes":{},
 			"x":-1610,
 			"y":-1100,
@@ -52,6 +42,51 @@
 			"y":-1100,
 			"width":360,
 			"height":600
+		},
+		{
+			"id":"b245af463a03a886",
+			"type":"text",
+			"text":"# UX\n\n## Interface Navigation\n- **Omnisearch:** search text within notes, results are still unusually messy and unprioritized\n- Neighbor\n- Front Matter Title: set a visible title separate from the actual file name. Appear in search? Useful for distinct file names + human readable. Format?\n- Mix Folders and Files: sort both alphabetically\n- Waypoint: auto-generate MOC, folders appear in Graph view but can be treated separately\n- Goto Position: jump to top/bottom of page\n- Ribbon Groups: group ribbon buttons, color & label\n- Colorful Folders: could associate with type\n- Calendars:\n\t- Full Calendar Remastered: sync with Google, pulls from ICS and dates in notes\n- Graph View\n\t- CosmoGraph 3D: planet, group by folder, arbitrary geographic features for memory aid\n\n## Homepage\n- Apex Dashboard: classes, projects, calendar, Pomodoro timer\n\n\n## Division between notes/sections\n- Longform: allows manually setting order of files within a \"project\"\n- Breadcrumbs: different relationships between notes by classes in metadata, can be slow, displays in dedicated side-bar which I don't really love.\n- Folder Nodes: pseudo-MOC\n- Single File Section Cards: each header is its own card, can make Kanban within 1 note (in-between separate files on 1 canvas and 1 note with linear divisions only\n- Callout Tracker: collect and redisplay all instances of 1 callout type as a group\n- Tabs: create tabs within a note for hidden, horizontal info\n- Creases: insert non-heading collapse points, collapse or expand by default and command\n- Living Mindmap / Canvas from Headings: headings are mindmap\n- \n## Appearance\n- **Unseen Changes Dot:** marks files that have been updated, might be nice to let students/centers see, especially for documentation\n- **Cornell Marginalia:** add marginal notes, great; but makes cursor freak out with arrow key use (Heather didn't have this problem)\n- Omni Book Reader: epub reader to replace system default pdf reader, ToC, remember position, page/scroll reading options, bookmarks, highlight notes\n- Virtual Footer: put query result, base, or other note at bottom of note\n- Vault Logo: upload ADVANCE logo to all vaults\n- Vault Badge: ^\n- Supercharged Links: format differently by metadata of linked note (can replace emoji in file name, a sort of \"display name\")",
+			"styleAttributes":{},
+			"x":-1630,
+			"y":-328,
+			"width":420,
+			"height":600
+		},
+		{
+			"id":"80758ccde7f6226a",
+			"type":"text",
+			"text":"# Design Principles\n1. **Functionality Over Familiarity**\n2. **Proprietary In, Open Out**\n3. **1 Source, Many Derivatives**\n4. **High Structure, Low Constraints**\n5. **1 Process, Many Resources**\n6. **Layered Optionality for Zombies & Rebels**",
+			"styleAttributes":{
+				"textAlign":"center",
+				"shape":null
+			},
+			"x":-1300,
+			"y":-1550,
+			"width":380,
+			"height":260,
+			"color":"6"
+		},
+		{
+			"id":"2315e12a547fd062",
+			"type":"text",
+			"text":"# Core Values\n1. **Accessible**\n\t- language\n\t- ease of use\n\t- familiarity\n\t- tech support\n\t- flexibility\n\t- mouse & keyboard support\n\t- hardware sensitive (light)\n2. **Comprehensive**\n\t- wide swath of features integrated into 1 tool\n\t- incorporate as many parts of the educational process as possible\n\t- accommodate all use cases\n3. **Helpful**\n\t- efficiency\n\t- improvement\n\t- innovation\n\t- transparency\n4. **Scaleable**\n\t- single structure\n\t- fixed costs only (no per user, per use)\n\t- low tech maintenance skills\n\t- distributed oversight",
+			"styleAttributes":{"textAlign":"center"},
+			"x":-360,
+			"y":-1510,
+			"width":240,
+			"height":220,
+			"color":"6"
+		},
+		{
+			"id":"b33a56be0b417998",
+			"type":"text",
+			"text":"# Plugins to Revisit\n- ZettelFlow\n- Vault CMS\n- Story Line",
+			"styleAttributes":{},
+			"x":-1420,
+			"y":540,
+			"width":440,
+			"height":320
 		},
 		{
 			"id":"99253c0a42f9e800",
@@ -71,16 +106,6 @@
 			"x":40,
 			"y":-328,
 			"width":380,
-			"height":600
-		},
-		{
-			"id":"b245af463a03a886",
-			"type":"text",
-			"text":"# UX\n\n## Interface Navigation\n- **Omnisearch:** search text within notes, results are still unusually messy and unprioritized\n- Mix Folders and Files: sort both alphabetically\n- Waypoint: auto-generate MOC, folders appear in Graph view but can be treated separately\n- Goto Position: jump to top/bottom of page\n- Ribbon Groups: group ribbon buttons, color & label\n- Colorful Folders: could associate with type\n- Calendars:\n\t- Full Calendar Remastered: sync with Google, pulls from ICS and dates in notes\n- Graph View\n\t- CosmoGraph 3D: planet, group by folder, arbitrary geographic features for memory aid\n\n## Homepage\n- Apex Dashboard: classes, projects, calendar, Pomodoro timer\n\n\n## Division between notes/sections\n- Longform: allows manually setting order of files within a \"project\"\n- Breadcrumbs: different relationships between notes by classes in metadata, can be slow, displays in dedicated side-bar which I don't really love.\n- Folder Nodes: pseudo-MOC\n- Single File Section Cards: each header is its own card, can make Kanban within 1 note (in-between separate files on 1 canvas and 1 note with linear divisions only\n- Callout Tracker: collect and redisplay all instances of 1 callout type as a group\n- Tabs: create tabs within a note for hidden, horizontal info\n- Creases: insert non-heading collapse points, collapse or expand by default and command\n- Living Mindmap / Canvas from Headings: headings are mindmap\n- \n## Appearance\n- **Unseen Changes Dot:** marks files that have been updated, might be nice to let students/centers see, especially for documentation\n- **Cornell Marginalia:** add marginal notes, great; but makes cursor freak out with arrow key use (Heather didn't have this problem)\n- Omni Book Reader: epub reader to replace system default pdf reader, ToC, remember position, page/scroll reading options, bookmarks, highlight notes\n- Virtual Footer: put query result, base, or other note at bottom of note\n- Vault Logo: upload ADVANCE logo to all vaults\n- Vault Badge: ^\n- Supercharged Links: format differently by metadata of linked note (can replace emoji in file name, a sort of \"display name\")",
-			"styleAttributes":{},
-			"x":-1630,
-			"y":-328,
-			"width":420,
 			"height":600
 		},
 		{"id":"885c809d3326a67b","type":"text","text":"# Teaching\n## Content\n\n\n## Teaching Graphics\n- Maps:\n\t- Maps\n\t- Leaflet\n\t- Map View\n- Family Trees:\n\t- **Charted Roots:** bridge tree to map movements, timeline creation\n\t- Grafily: simpler\n- Diagrams, Mindmaps, Tables:\n\t- Mermaid Tools\n\t- Kroki: mermaid\n\t- Excalibrain: (can replace breadcrumbs?)\n\t- JustFTables\n\t- Structural Tables\n\t- Advanced Tables\n\t- Tracker: charts/graphs\n- Slideshows:\n\t- Slideshow\n- Flashcards:\n\t- Flash Cards:\n- Images\n\t- Imagine\n\t- Gallery Hub\n\t- Image Layouts\n\t- \n- **Story Line:** maps, graphs, objectives, resources, lots of stuff\n- Markdown Chat Blocks: simulated dialogues\n- \n## Assignments\n- Quizzes:\n\t- Quizzable\n\t- CBT-Exam: smart review, score history, flagged for review\n\t- LearnKit: spaced-repetition, flashcards, tests\n- Classroom Tools\n\t- Pomodoro Timer\n\t- \n## Biblical Language Tools\n- Torah Verse Inserter: inserts in textblock, Aleppo Codex text via Sefaria, \n- Diacritics-Free Search: I think this feature got added in a recent update for all Obsidian\n- YouVersion Linker: \n- The Scripture Injector: inserts as callout, supports ESV if you input your own free API key\n- RTL Support: sets notes to RTL/LTR; also possibly replaced by general update\n- Wordbook Layout: ??, for vocab\n- Makarios: \"smart book mapper\"?, auto-complete verse references, side-by-side Bible versions\n- Bible Search: translations, cross-references, maps, church history family tree\n- Blur: hide text, reveal on mouse-over\n- ","x":-780,"y":-328,"width":400,"height":600},
@@ -123,31 +148,6 @@
 			"y":920,
 			"width":480,
 			"height":260
-		},
-		{
-			"id":"80758ccde7f6226a",
-			"type":"text",
-			"text":"# Design Principles\n1. **Functionality Over Familiarity**\n2. **Proprietary In, Open Out**\n3. **1 Source, Many Derivatives**\n4. **High Structure, Low Constraints**\n5. **1 Process, Many Resources**\n6. **Layered Optionality for Zombies & Rebels**",
-			"styleAttributes":{
-				"textAlign":"center",
-				"shape":null
-			},
-			"x":-1300,
-			"y":-1550,
-			"width":380,
-			"height":260,
-			"color":"6"
-		},
-		{
-			"id":"2315e12a547fd062",
-			"type":"text",
-			"text":"# Core Values\n1. **Accessible**\n\t- language\n\t- ease of use\n\t- familiarity\n\t- tech support\n\t- flexibility\n\t- mouse & keyboard support\n\t- hardware sensitive (light)\n2. **Comprehensive**\n\t- wide swath of features integrated into 1 tool\n\t- incorporate as many parts of the educational process as possible\n\t- accommodate all use cases\n3. **Helpful**\n\t- efficiency\n\t- improvement\n\t- innovation\n\t- transparency\n4. **Scaleable**\n\t- single structure\n\t- fixed costs only (no per user, per use)\n\t- low tech maintenance skills\n\t- distributed oversight",
-			"styleAttributes":{"textAlign":"center"},
-			"x":-360,
-			"y":-1510,
-			"width":240,
-			"height":220,
-			"color":"6"
 		}
 	],
 	"edges":[],
